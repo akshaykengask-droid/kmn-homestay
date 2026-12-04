@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100" role="img" aria-labelledby="title desc">
+  <title id="title">Kalsubai Mountain View Homestay</title>
+  <desc id="desc">A round mountain badge beside the Kalsubai Mountain View Homestay wordmark.</desc>
+  <circle cx="50" cy="50" r="46" fill="#42644d"/>
+  <circle cx="69" cy="29" r="8" fill="#d48657"/>
+  <path d="M17 64 39 36l13 16 14-20 23 32" fill="none" stroke="#fffefa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m31 48 8 6 7-5m13-2 8 8 7-5m5 9 9 7M18 72h64" fill="none" stroke="#e9d8bd" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="47" fill="#23352c" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="1.2">KALSUBAI</text>
+  <path d="M117 57h247" stroke="#d48657" stroke-width="2"/>
+  <text x="118" y="76" fill="#42644d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">MOUNTAIN VIEW HOMESTAY</text>
+  <text x="370" y="76" fill="#7b7669" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.4">KMV</text>
+</svg>
